@@ -68,7 +68,4 @@ class VoiceCalculatorApp:
 
         self.button.config(state="normal")
 
-if __name__ == "__main__":
-    root = tk.Tk()
-    app = VoiceCalculatorApp(root)
-    root.mainloop()
+
