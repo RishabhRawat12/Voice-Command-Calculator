@@ -1,16 +1,23 @@
 # 🎙️ Voice Command Calculator
 
-A Python-based calculator that takes **voice input**, interprets it into mathematical expressions, and returns the result with both **text and speech output**.  
-It uses `speech_recognition`, `pyttsx3`, and `tkinter` to provide an interactive voice-enabled experience.
+A Python-based calculator that accepts **voice commands**, converts them into safe mathematical expressions, and returns results using both **text output and speech feedback**.
+
+The project is designed with clean separation of concerns and avoids unsafe evaluation methods like `eval()`.
 
 ---
 
 ## 🚀 Features
-- Voice-controlled mathematical calculations.
-- Supports operations like addition, subtraction, multiplication, division, modulus, powers, square root, and cube root.
-- Text-to-speech feedback for inputs and results.
-- Simple and user-friendly GUI built with Tkinter.
-- Graceful error handling for invalid inputs, syntax errors, and division by zero.
+- Voice-controlled mathematical calculations
+- Supports:
+  - Addition, subtraction, multiplication, division
+  - Modulus and power operations
+  - Square root and cube root
+- Text-to-speech feedback for results
+- Simple and interactive GUI built with Tkinter
+- Robust error handling for:
+  - Invalid expressions
+  - Missing operands
+  - Division by zero
 
 ---
 
@@ -19,3 +26,14 @@ It uses `speech_recognition`, `pyttsx3`, and `tkinter` to provide an interactive
 - **Tkinter** – GUI framework
 - **pyttsx3** – Text-to-speech engine
 - **speech_recognition** – Speech-to-text conversion
+
+---
+
+## ▶️ How to Run
+
+1. Install dependencies:
+   ```bash
+   pip install speechrecognition pyttsx3 pyaudio
+2. Run the application:
+  ```bash
+  python main.py
